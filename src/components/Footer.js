@@ -304,8 +304,7 @@ function Footer() {
         >
           © {new Date().getFullYear()} Bhaktamar Wale Baba. All Rights Reserved.{" "}
           <br />
-          Designed & Developed by{" "}
-          <strong style={{ color: "#c97b2b" }}>MK e-Tech Private Limited</strong>
+  
         </p>
       </div>
     </footer>
